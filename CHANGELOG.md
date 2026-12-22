@@ -6,6 +6,21 @@ All notable changes to `phil/slides-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.7-alpha - 2026-12-22
+
+### Removed
+
+- The Shadcn kit is no longer supported: `phil/ux-kit-shadcn` leaves the development requirements, the buttons are
+  drawn and tested with the recipe `Button` of `phil/ux-kit-bundle` only, and the stylesheet no longer falls back on
+  the tokens of the Shadcn kit.
+
+### Security
+
+- Requires `twig/twig` 3.32.1: the security release of Twig of 2026-12-21 fixes the advisories on the earlier versions,
+  which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`, `CVE-2026-156285` and
+  `CVE-2026-156286`.
+- Requires `phil/ujo-bundle` 0.1.5-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.6-alpha - 2026-12-18
 
 ### Changed

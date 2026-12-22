@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c0f14eafea2d830f47ca6d27557a918316281c49baeb250c201f3808eaabb46b -->
+<!-- phil-dev source-sha256=10ce5a7be7cd00fcabf11a187f4527d584f3f270f58765c5c219e1b2b030f71c -->
 <!-- phil-dev source-sha256=0 -->
 # Journal des modifications
 
@@ -7,6 +7,22 @@
 Tous les changements notables de `phil/slides-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.7-alpha - 2026-12-22
+
+### Retiré
+
+- Le kit Shadcn n'est plus pris en charge : `phil/ux-kit-shadcn` quitte les dépendances de développement, les
+  boutons sont dessinés et testés avec la recette `Button` de `phil/ux-kit-bundle` seule, et la feuille de style ne se
+  replie plus sur les jetons du kit Shadcn.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
+- Exige `phil/ujo-bundle` 0.1.5-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.6-alpha - 2026-12-18
 
