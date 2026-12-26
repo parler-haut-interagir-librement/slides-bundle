@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=10ce5a7be7cd00fcabf11a187f4527d584f3f270f58765c5c219e1b2b030f71c -->
+<!-- phil-dev source-sha256=8ffa2db2db13f43a93388d6d9036dd422fe8dce259b37aae92211625b0ea489f -->
 <!-- phil-dev source-sha256=0 -->
 # Journal des modifications
 
@@ -7,6 +7,16 @@
 Tous les changements notables de `phil/slides-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.8-alpha - 2026-12-26
+
+### Modifié
+
+- Accepte `phil/ujo` 0.4, la version mineure qu'ouvre sa branche principale, ainsi que 0.3.
+
+### Sécurité
+
+- Exige `phil/markup` 0.6.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.7-alpha - 2026-12-22
 
